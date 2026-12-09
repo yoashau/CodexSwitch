@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>CodexSwitch</AssemblyName>
+    <Product>CodexSwitch</Product>
+    <Description>Switch ChatGPT/Codex accounts between Windows and WSL/SSH remotes.</Description>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>../assets/CodexSwitch.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="remote.py" LogicalName="CodexSwitch.remote.py" />
+    <EmbeddedResource Include="../assets/CodexSwitch.ico" LogicalName="CodexSwitch.CodexSwitch.ico" />
+    <EmbeddedResource Include="../assets/CodexSwitch-dark.ico" LogicalName="CodexSwitch.CodexSwitch-dark.ico" />
+  </ItemGroup>
+</Project>

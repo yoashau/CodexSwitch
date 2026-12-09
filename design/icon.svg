@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" data-snap-y="4.5 11.5">
+  <!-- CodexSwitch mark: two opposing account nodes linked by bidirectional switch arrows.
+       1-epx monoline geometry on a 16-epx grid matching Windows 11 native system tray icons. -->
+  <circle cx="3.1" cy="4.5" r="1.9"/>
+  <path d="M 5.0 4.5 L 14.5 4.5 M 11.85 1.85 L 14.5 4.5 L 11.85 7.15"/>
+  <circle cx="12.9" cy="11.5" r="1.9"/>
+  <path d="M 11.0 11.5 L 1.5 11.5 M 4.15 8.85 L 1.5 11.5 L 4.15 14.15"/>
+</svg>
